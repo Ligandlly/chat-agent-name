@@ -1,0 +1,14 @@
+{
+  "name": "chat-agent-name",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "package": "npm run build && rm -f chat-agent-name-1.0.0.zip && zip -r chat-agent-name-1.0.0.zip . -x 'node_modules/*' '.git/*' '*.zip'"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "typescript": "^5.0.0",
+    "@vitejs/plugin-react": "^4.0.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "chat-agent-name",
+  "name": "Chat Agent Name",
+  "version": "1.0.0",
+  "type": "frontend",
+  "description": "Renames the assistant name shown beside the avatar on the chat page from QwenPaw to 智能体.",
+  "author": "QwenPaw User",
+  "entry": { "frontend": "dist/index.js" }
+}
